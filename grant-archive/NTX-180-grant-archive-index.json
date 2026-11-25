@@ -1,0 +1,458 @@
+{
+ "archive": "Innovate BC microgrant \u2014 Noter full grant file (local signed archive index)",
+ "created": "2026-11-25",
+ "root": "/home/hatch/workspace/innovate-bc-microgrant",
+ "file_count": 87,
+ "categories_present": [
+  "application (application-draft.md, application-draft-v2.md)",
+  "pitch deck (noter-pitch-deck-2026-11-20.pdf)",
+  "plans (business-plan.md, spend-plan.md, calendar-plan.md, company-overview.md, requirements.md, swot.md)",
+  "provider quotes correspondence (drafts/*.eml, providers.md, providers-15-more.md)",
+  "incorporation pack (incorporation-pack.md) \u2014 document only, NO filing made",
+  "sign-off gate (SIGN-OFF-GATE-NTX-062.md)",
+  "QA / proofs (qa/noter-test-2026-11-23.log, qa/noter-test-2026-11-23.status, qa/slide-06.png)",
+  "prior snapshot (submission-archive/package-snapshot-2026-11-25.json)"
+ ],
+ "categories_absent": [
+  "funding agreement \u2014 NONE exists: application NOT SUBMITTED (submission-archive/package-snapshot-2026-11-25.json states NOT SUBMITTED; incorporation hard gate PARKED)",
+  "invoices / proof of payment \u2014 NONE exist: no award, no spend yet; provider .eml files are quote requests/replies, not invoices",
+  "final report \u2014 future-dated 2027-03-19 (see NTX-175 record)"
+ ],
+ "files": [
+  {
+   "path": "SIGN-OFF-GATE-NTX-062.md",
+   "sha256": "8672ca0f0152d59d999629a1c45364c47d4231a93146cd3ea48c1d751a5ad17b",
+   "size": 669
+  },
+  {
+   "path": "SIGN-OFF-GATE-NTX-062.md.sig",
+   "sha256": "0369ade2d28ab0c9acdc8fb507662b86540f16b834dc31b7abdd53209d6eb47d",
+   "size": 152
+  },
+  {
+   "path": "application-draft-v2.md",
+   "sha256": "d6f527f9a4f066c6d84f3bb8df5031d76a7a838598147ba063bee49a21966a7a",
+   "size": 23344
+  },
+  {
+   "path": "application-draft-v2.md.sig",
+   "sha256": "6f3f4fed4c7ab1a378bd4a31c34dfb09c32a6ec857291d338ed2f752463612b9",
+   "size": 152
+  },
+  {
+   "path": "application-draft.md",
+   "sha256": "0cb3010a3f4fa6cb791573e831e36f01600e6887dc12a64241857f458ff4748e",
+   "size": 11661
+  },
+  {
+   "path": "application-draft.md.sig",
+   "sha256": "dab09b1582954bcdd405e3f7a02170997ac0e8db3433351832aefc41d17b08ef",
+   "size": 152
+  },
+  {
+   "path": "build-deck.py",
+   "sha256": "0823be5af0effc26dbef977c37ddcc5c4c7750a32f093dd02792461125cc75c3",
+   "size": 17403
+  },
+  {
+   "path": "build-deck.py.sig",
+   "sha256": "b28b90a22979ce3d19acacf318ad42231b152a2c96da59bf9e96bcfb156eb9f6",
+   "size": 152
+  },
+  {
+   "path": "business-plan.md",
+   "sha256": "57eb64c69f6efc6e0384dc61b0f785c3265f99bba689bc40a0ee3c5aa44c3a1c",
+   "size": 35337
+  },
+  {
+   "path": "business-plan.md.sig",
+   "sha256": "5e9b269e13dec71694dfa2b547024fdf0bf604becbbf8b09ecb74bed9369aece",
+   "size": 152
+  },
+  {
+   "path": "calendar-plan.md",
+   "sha256": "efd7ce89352bf8e6489d9493063a7700b5b95403b5e79aab821aad8858b227be",
+   "size": 5139
+  },
+  {
+   "path": "calendar-plan.md.sig",
+   "sha256": "324f66f6c7ea59f91f84480a5222accbfe31fc541492f4be6c1d3ca88c855e9b",
+   "size": 152
+  },
+  {
+   "path": "company-overview.md",
+   "sha256": "cb56aacacdd0a8fa4d539201123b5cd437910ee9de62e71d5a6d0ae111f07298",
+   "size": 8049
+  },
+  {
+   "path": "company-overview.md.sig",
+   "sha256": "45f8abf7590b607e8dcbae0418f1f475451e8e9a457de2804bd65b0396716b4d",
+   "size": 152
+  },
+  {
+   "path": "drafts/01-pax-law.eml",
+   "sha256": "7750ad3cf87e5d281c52fe4366e228566ab4a6c8f890497da97e0e48387dcf62",
+   "size": 1405
+  },
+  {
+   "path": "drafts/02-alphabetica-law.eml",
+   "sha256": "e8f9e017760852851a95b25ba528332af58839d5bf6093c06466d1ae4baf66a0",
+   "size": 1911
+  },
+  {
+   "path": "drafts/03-traztech.eml",
+   "sha256": "e8cf7265dcd1fcd6e554107318d5833baf085d1772ad1f846bb84a17ae1de834",
+   "size": 1718
+  },
+  {
+   "path": "drafts/04-arbutus.eml",
+   "sha256": "2a8656c3a0c8b276681c174415c81497895f1867dd4a447d17391a890e49f7c9",
+   "size": 1665
+  },
+  {
+   "path": "drafts/05-kasm.eml",
+   "sha256": "93d5b80ed7d96c09057e6acac33517700b836cc78fd6d38bff0fe493cbc1ed31",
+   "size": 1527
+  },
+  {
+   "path": "drafts/06-fulcrum-law.eml",
+   "sha256": "63ebd918ad847bdb7c8c90fefdd718948240dbbad82e413a542a910796aaed28",
+   "size": 1412
+  },
+  {
+   "path": "drafts/06-fulcrum-law.eml.sig",
+   "sha256": "5d00b0a201d0ceffca75bd5bc1afd52dc83d223b71f609646d61541d87b3036b",
+   "size": 152
+  },
+  {
+   "path": "drafts/07-miller-titerle.eml",
+   "sha256": "5e87d606258bd61a95d815f64bfc4f5c548b60d3c5fb16141aadbb873aaf510d",
+   "size": 1413
+  },
+  {
+   "path": "drafts/07-miller-titerle.eml.sig",
+   "sha256": "04b82b88bfb52e4eb0b2c2c08394d896e556cedd0722be1eea6e13f39b3a4e5e",
+   "size": 152
+  },
+  {
+   "path": "drafts/08-segev-llp.eml",
+   "sha256": "903d0afa1d240743a8dafb2a27ce2ea4b6b78aff752942bd9a21a5f303345506",
+   "size": 1409
+  },
+  {
+   "path": "drafts/08-segev-llp.eml.sig",
+   "sha256": "13e188f84fe81e2e2b9ed18ddfdb2c3310dd4cce8dfbd20b836721ae115f6148",
+   "size": 152
+  },
+  {
+   "path": "drafts/09-oyen-wiggs.eml",
+   "sha256": "96c97c2cf120ad17910b1d33cc15ecec960ebfc4a7208120614f19ab1261cbcc",
+   "size": 1891
+  },
+  {
+   "path": "drafts/09-oyen-wiggs.eml.sig",
+   "sha256": "3bcaa4e09a75a3b7890ea2ea495aede03ac922a9752b3fa3e36e86d4be6bb2b0",
+   "size": 152
+  },
+  {
+   "path": "drafts/10-pck-ip.eml",
+   "sha256": "44c4e37b4eb0b08adb106cc1b7ce11578ec5aa1fd3413703c42ccc033238efab",
+   "size": 2035
+  },
+  {
+   "path": "drafts/10-pck-ip.eml.sig",
+   "sha256": "3276ec9af0fdad986879af79c510ecdc7ef313746b8c98f12c73186c660eb379",
+   "size": 152
+  },
+  {
+   "path": "drafts/11-smart-biggar.eml",
+   "sha256": "a773099c4336cfadff041ff0e483298587d0bc7a305c9346a8c19745d54aa45f",
+   "size": 1879
+  },
+  {
+   "path": "drafts/11-smart-biggar.eml.sig",
+   "sha256": "d19c884d14111e3f1528bffca53791c360e53374f2e5c158d960a29bf1d596e6",
+   "size": 152
+  },
+  {
+   "path": "drafts/12-isa-cybersecurity.eml",
+   "sha256": "62aeff793425cf6c317bb7c08b12206a1a33e7255765ecfde9cd4fc4f45583f5",
+   "size": 1723
+  },
+  {
+   "path": "drafts/12-isa-cybersecurity.eml.sig",
+   "sha256": "cf8dad047a581d6366f90239e082fab692b954243588fae0688d814cb526e7db",
+   "size": 152
+  },
+  {
+   "path": "drafts/13-packetlabs.eml",
+   "sha256": "bd97290f36b2429e9aa20101b51200d5027794a0c300e84e730e19b9c5dba853",
+   "size": 1717
+  },
+  {
+   "path": "drafts/13-packetlabs.eml.sig",
+   "sha256": "ed129c8ab47917d6afd9f4e8bedf29bf7e5f82b8c464e7ea79079e4d8d218593",
+   "size": 152
+  },
+  {
+   "path": "drafts/14-field-effect.eml",
+   "sha256": "50ef8025b7a4f50067c23d8c82f30d4f6f2c67ed2fc18d087b51c4937682f3ea",
+   "size": 1722
+  },
+  {
+   "path": "drafts/14-field-effect.eml.sig",
+   "sha256": "494510aaa72eafa26b85d1f662b5e0fd12e6ca12025b79c543dc6df9fade45bf",
+   "size": 152
+  },
+  {
+   "path": "drafts/15-ledgerive.eml",
+   "sha256": "678c7168dbd235ee8ee81f26770d3156843e85dbe17f1aa933004703f86f1259",
+   "size": 1656
+  },
+  {
+   "path": "drafts/15-ledgerive.eml.sig",
+   "sha256": "4b1f5b354b98edcf4e74e5a86d44f71a3914c35841a083f31339d8ddf0c8a9f7",
+   "size": 152
+  },
+  {
+   "path": "drafts/16-twenty32.eml",
+   "sha256": "0f18e58ecc28953a23ca36fe0ba1994f7dfd9cb6d1554cbcff09813a246650f6",
+   "size": 1654
+  },
+  {
+   "path": "drafts/16-twenty32.eml.sig",
+   "sha256": "e322436ecabcb4d32c2e041264bacd660517c8ea233ccc5a57aa77285a794a23",
+   "size": 152
+  },
+  {
+   "path": "drafts/17-concept-accounting.eml",
+   "sha256": "03dcdd83672dba8474560ca1aac3c4126b628486433f9f60dc120ebfca29b204",
+   "size": 1666
+  },
+  {
+   "path": "drafts/17-concept-accounting.eml.sig",
+   "sha256": "13d7cbbcad59f0d29739b624577ff8c9c12e82d65775d6b67bc49b29cd33e4aa",
+   "size": 152
+  },
+  {
+   "path": "drafts/18-taimaa.eml",
+   "sha256": "dc06c4d3aeafa77e631053c177ee3c3f56b87211f98f05259b68fc6b067215f8",
+   "size": 1528
+  },
+  {
+   "path": "drafts/18-taimaa.eml.sig",
+   "sha256": "37d8450c9bcb54682f521e73f1cedccbc28fbc9ac5df46845999166277d364b3",
+   "size": 152
+  },
+  {
+   "path": "drafts/19-iota-field.eml",
+   "sha256": "c0d41cfe09ffb6cfaad4c9b9ee6a4ac849541068c7ecfe336c760490be2230fd",
+   "size": 1521
+  },
+  {
+   "path": "drafts/19-iota-field.eml.sig",
+   "sha256": "49c23c92ba0e2846ea2cfbd9b854462d46dacf0ee17faf5420a35de5244ec05f",
+   "size": 152
+  },
+  {
+   "path": "drafts/20-bizcan.eml",
+   "sha256": "2bead8087d5a3b07d09975f452423a375f707d5e848e631f56700ffb85e7aef8",
+   "size": 1525
+  },
+  {
+   "path": "drafts/20-bizcan.eml.sig",
+   "sha256": "960c2619ef70557b21a0310637bf32ecf4a39b416978ed79422c7e9327bd2670",
+   "size": 152
+  },
+  {
+   "path": "drafts/alphabetica-followup-2026-11-22.eml",
+   "sha256": "19fb6576760d553f048686ac0634a2acede708b61511da37bc5e35ed1353cbf0",
+   "size": 1168
+  },
+  {
+   "path": "drafts/send-logs-15/06-fulcrum-law.eml.log",
+   "sha256": "185ca984bcfe847babecc4ffb3b9df15f3838954d5fb0049e822c7a73808de77",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/07-miller-titerle.eml.log",
+   "sha256": "c03ec442d088aff35fb1099dd5e129b5391799f05759a7b457b0a27418309ce8",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/08-segev-llp.eml.log",
+   "sha256": "887cbdd875a97622a5167e3478f19a1c446796cec6d3dd98fc7797a5abf647b7",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/09-oyen-wiggs.eml.log",
+   "sha256": "ee6e3fdec6114f97a1101c00fd62b9c39b3f3eed04a4d9de129043ad9b5cbfa2",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/10-pck-ip.eml.log",
+   "sha256": "aad7a7bcfd32dafc3e137c02b10ceefdd792ec4fef0021071191c4a9c273fefc",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/11-smart-biggar.eml.log",
+   "sha256": "9ee3751e8e811bdd997364e5cc9fe07327287cacc9e23336e325215c44328123",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/12-isa-cybersecurity.eml.log",
+   "sha256": "fc0e551ea1613e16e060b542ea2da1c90cb0fb1f5e7a36250eb0124b7e5ab4dc",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/13-packetlabs.eml.log",
+   "sha256": "61e000b9858bf46620a12ecbdcca1e749d05c0a9786e4f57b8a1b009d67fa692",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/14-field-effect.eml.log",
+   "sha256": "e322a8aa802c49a4e68ae555c6dad80aeaa3c6e712836e5ced2b0c01a23558b5",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/15-ledgerive.eml.log",
+   "sha256": "0af081e66a250d286081c71a3b1922524c7fae2fefebcf7c71440fc7ce2dbc6f",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/16-twenty32.eml.log",
+   "sha256": "4e465a37b9a6103632fd1fc6e40030e18db8f43cf3d1e764615d910acebb7e74",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/17-concept-accounting.eml.log",
+   "sha256": "addd209e8455ef0a9a607b1ae19ef8a41e058d3f77101bb3f16b4b49ec52c56d",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/18-taimaa.eml.log",
+   "sha256": "027cb28d51439a8dacdef37dae5dac6a09fa419e05bba0943cf4db122d27d94b",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/19-iota-field.eml.log",
+   "sha256": "d6cbb659bf0bdfeb0af98d2f86ef9146fda5cee8d321667a7e0987a7bf92ea3d",
+   "size": 240
+  },
+  {
+   "path": "drafts/send-logs-15/20-bizcan.eml.log",
+   "sha256": "fd0113bc41e0af1d90da774e1e0349eddef219d6851af4ddc809a02fefbeebb6",
+   "size": 240
+  },
+  {
+   "path": "incorporation-pack.md",
+   "sha256": "5fd31e7c66ca761d19f5d262e7e8ea8d5ed3b3be181952150436da19753a9d13",
+   "size": 29320
+  },
+  {
+   "path": "incorporation-pack.md.sig",
+   "sha256": "8c5a2f755018db78822ceb9e11c8186cb6c64eb2fa736950352530c85a5ff9dc",
+   "size": 152
+  },
+  {
+   "path": "noter-pitch-deck-2026-11-20.pdf",
+   "sha256": "62748acb31a25019f6b6e77ca370d4ced66e111117bbb4ec8968a267911c8f0e",
+   "size": 91551
+  },
+  {
+   "path": "noter-pitch-deck-2026-11-20.pdf.sig",
+   "sha256": "401c1dd64ba1adc0b3d288dde12b21767dad822c299a4d7738100bbdb35ba1aa",
+   "size": 152
+  },
+  {
+   "path": "notion-setup-report.md",
+   "sha256": "06cce00d1078b6a532fca28ea95eb9e3bb339d35038a417cb85dc80f7aa593a8",
+   "size": 3353
+  },
+  {
+   "path": "notion-setup-report.md.sig",
+   "sha256": "a9867fa4dcde1a1cda833cbf074d6f37f397a2dfd481320cdcd3fafe7f7f83f6",
+   "size": 152
+  },
+  {
+   "path": "providers-15-more.md",
+   "sha256": "4c30d0933c2a014a4531d4dff5e7f5c39b05d295a109a291dff9462e03d4b3e2",
+   "size": 20643
+  },
+  {
+   "path": "providers-15-more.md.sig",
+   "sha256": "0df1b555e20d65bf54af006c864222138c20987d6f7a8e3d64162c5155aa9e98",
+   "size": 152
+  },
+  {
+   "path": "providers.md",
+   "sha256": "0e142cf91076099aa5c0601e616fe7a492a4ba4493406448802c06ebf3008016",
+   "size": 5992
+  },
+  {
+   "path": "providers.md.sig",
+   "sha256": "ea373b1f7c060b107747b678206bc9337de055cc84c3b9200641c49920246c53",
+   "size": 152
+  },
+  {
+   "path": "qa/noter-test-2026-11-23.log",
+   "sha256": "b2ff132a0963c2bda0efa9291e00318e1ba7f892040faaca4c7a5a5c452d5d36",
+   "size": 13699
+  },
+  {
+   "path": "qa/noter-test-2026-11-23.status",
+   "sha256": "19eaf43821a7660ec323a87c8457bf74823beb296c39f5e01aa8a683aa50f061",
+   "size": 7
+  },
+  {
+   "path": "qa/slide-06.png",
+   "sha256": "6f9093fac5e2cbe368803bee05d29b2c836781ed6d01ce111e2b1c6a4729377c",
+   "size": 53467
+  },
+  {
+   "path": "requirements.md",
+   "sha256": "aec84c5473b7df274389d6e8dca1c46236ba54d18dacc0baf5bb79f2d2219667",
+   "size": 16994
+  },
+  {
+   "path": "requirements.md.sig",
+   "sha256": "7e343d0925d75d762a39c60a9f7ef768660f14d571b0217c3de5674594447fb0",
+   "size": 152
+  },
+  {
+   "path": "spend-plan.md",
+   "sha256": "8f0fb1e5200feeda0396e25956e24046792816ccfd9e2456bf0592a37212e098",
+   "size": 25033
+  },
+  {
+   "path": "spend-plan.md.sig",
+   "sha256": "0175e395b35beff971d03f592a859f84e47fa4be334de4534538e0f5b58fcd87",
+   "size": 152
+  },
+  {
+   "path": "submission-archive/package-snapshot-2026-11-25.json",
+   "sha256": "0a04d4cb649137592f8c84ec573f353f19c68d066e8132d4b0dca8cb567325a0",
+   "size": 1362
+  },
+  {
+   "path": "swot.md",
+   "sha256": "511f78f72c58b92945f85fd2c59eae106de0553b75ceb7116ba4590642e09c75",
+   "size": 9059
+  },
+  {
+   "path": "swot.md.sig",
+   "sha256": "8de0827f6fb85550ceb9f1e29513bc6e142e31070eea22e85579f7b684ee9144",
+   "size": 152
+  },
+  {
+   "path": "vancan-rename-report.md",
+   "sha256": "65853f30e0ebaa8900718628598d04f1eec15a7ae2a17c56d0e43fedb3c83b5a",
+   "size": 6958
+  },
+  {
+   "path": "vancan-rename-report.md.sig",
+   "sha256": "766a066401626c2affe35a8d9c46ef6e36b81eefcb75f1c0da3caf1c15424d5f",
+   "size": 152
+  }
+ ]
+}

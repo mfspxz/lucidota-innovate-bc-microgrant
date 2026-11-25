@@ -1,0 +1,29 @@
+{
+ "samples": [
+  {
+   "path": "SIGN-OFF-GATE-NTX-062.md",
+   "index_sha256": "8672ca0f0152d59d999629a1c45364c47d4231a93146cd3ea48c1d751a5ad17b",
+   "recomputed_sha256": "8672ca0f0152d59d999629a1c45364c47d4231a93146cd3ea48c1d751a5ad17b",
+   "match": true,
+   "bytes_read": 669,
+   "first_line": "# Sign-off gate item \u2014 NTX-062 frozen submission candidate"
+  },
+  {
+   "path": "drafts/18-taimaa.eml",
+   "index_sha256": "dc06c4d3aeafa77e631053c177ee3c3f56b87211f98f05259b68fc6b067215f8",
+   "recomputed_sha256": "dc06c4d3aeafa77e631053c177ee3c3f56b87211f98f05259b68fc6b067215f8",
+   "match": true,
+   "bytes_read": 1528,
+   "first_line": "To: contact@taimaa.ca"
+  },
+  {
+   "path": "vancan-rename-report.md.sig",
+   "index_sha256": "766a066401626c2affe35a8d9c46ef6e36b81eefcb75f1c0da3caf1c15424d5f",
+   "recomputed_sha256": "766a066401626c2affe35a8d9c46ef6e36b81eefcb75f1c0da3caf1c15424d5f",
+   "match": true,
+   "bytes_read": 152,
+   "first_line": "wsig1:d452a6b7bdefd1ac:a2901a90e47e85b4cdbb793c8e21edf5b553616d168b01183077be8dd9b5d05b329fa29ee9ad99e6529ad0496dbb86b29"
+  }
+ ],
+ "verdict": "3/3 opened by index reference, hashes match"
+}
