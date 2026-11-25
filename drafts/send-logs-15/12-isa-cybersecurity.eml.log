@@ -1,0 +1,8 @@
+{
+  "id": "1a1fb4d4daefd4ef",
+  "labelIds": [
+    "SENT"
+  ],
+  "threadId": "1a1fb4d4daefd4ef"
+}
+Sent. Tell the user who it went to and the subject. Keep Gmail message, thread and draft IDs out of your reply unless the user asked for them.

@@ -1,0 +1,37 @@
+{
+  "archived_at": "2026-11-25",
+  "status": "NOT SUBMITTED \u2014 no portal submission exists; incorporation hard gate PARKED by Zack (no mad cash). This is a timestamped snapshot of the frozen submission candidate package, NOT a submission confirmation.",
+  "frozen_candidate": "application-draft-v2.md (see SIGN-OFF-GATE-NTX-062.md, frozen sha256 d6f527f9a4f066c6d84f3bb8df5031d76a7a838598147ba063bee49a21966a7a)",
+  "files": [
+    {
+      "file": "application-draft-v2.md",
+      "sha256": "d6f527f9a4f066c6d84f3bb8df5031d76a7a838598147ba063bee49a21966a7a",
+      "size": 23344
+    },
+    {
+      "file": "business-plan.md",
+      "sha256": "57eb64c69f6efc6e0384dc61b0f785c3265f99bba689bc40a0ee3c5aa44c3a1c",
+      "size": 35337
+    },
+    {
+      "file": "spend-plan.md",
+      "sha256": "8f0fb1e5200feeda0396e25956e24046792816ccfd9e2456bf0592a37212e098",
+      "size": 25033
+    },
+    {
+      "file": "company-overview.md",
+      "sha256": "cb56aacacdd0a8fa4d539201123b5cd437910ee9de62e71d5a6d0ae111f07298",
+      "size": 8049
+    },
+    {
+      "file": "requirements.md",
+      "sha256": "aec84c5473b7df274389d6e8dca1c46236ba54d18dacc0baf5bb79f2d2219667",
+      "size": 16994
+    },
+    {
+      "file": "noter-pitch-deck-2026-11-20.pdf",
+      "sha256": "62748acb31a25019f6b6e77ca370d4ced66e111117bbb4ec8968a267911c8f0e",
+      "size": 91551
+    }
+  ]
+}

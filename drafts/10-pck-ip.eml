@@ -1,0 +1,23 @@
+To: intakes@pckip.com
+Subject: Quote request — IP package (assignment, patentability, US provisional, FTO, trademark) for Innovate BC microgrant
+
+Hello PCK team,
+
+I'm Zackary Cameron, solo founder of Cute City, a BC software company (currently incorporating in BC). I'm applying for an Innovate BC commercialization microgrant — deadline Nov 27 — and I need a fixed-fee quotation for IP work to include in the application. The project would run Jan–Mar 2027 if the grant is awarded (decisions Dec 15), so this is a quote for a future engagement, contingent on the award.
+
+The product is Noter, an end-to-end-encrypted notes app (Rust, public repo at github.com/mfspxz/lucidota-noter). The core mechanisms are mesh sync over encrypted TCP, signed envelopes with version vectors, and airgap bundle transfer. It's been public since October 2026, so the 12-month grace period runs to about October 2027 — the provisional filing in Jan–Mar 2027 is the time-sensitive piece.
+
+Could you quote the following as one package, with a per-item breakdown?
+
+1. IP assignment (author → company) + IP strategy memo. I understand Perry + Currier Inc. is an agency and legal services run through PCK IP Lawyers LLP — please confirm how the assignment would be handled.
+2. Patentability search + opinion on the core mechanisms above.
+3. US provisional patent application — drafting + USPTO filing. I'm Canada-domiciled; is US provisional representation covered in-house, or do you coordinate via US counsel?
+4. Freedom-to-operate assessment, scoped to the core sync/mesh claims (simple-software scope).
+5. Trademark application — one mark, one class, CIPO online. The mark is "Noter".
+
+Could you send back (a) a fixed-fee quotation with per-item figures, (b) a brief scope of work, and (c) a short note on your relevant experience? I need it by Monday Nov 23 if at all possible, Tuesday Nov 24 at the latest — the grant budget locks Monday.
+
+Thanks,
+Zackary Cameron
+Cute City — cutecity.cc
+maroonedpilot@gmail.com · 236-979-8735

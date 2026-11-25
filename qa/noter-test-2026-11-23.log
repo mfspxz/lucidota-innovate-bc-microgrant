@@ -1,0 +1,348 @@
+warning: variable does not need to be mutable
+   --> crates/noter-mobile/src/lib.rs:173:9
+    |
+173 |     let mut z = secs.div_euclid(86400) + 719468;
+    |         ----^
+    |         |
+    |         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `noter-mobile` (lib) generated 1 warning (run `cargo fix --lib -p noter-mobile` to apply 1 suggestion)
+warning: `noter-mobile` (lib test) generated 1 warning (1 duplicate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 8.91s
+     Running unittests src/lib.rs (target/debug/deps/noter_airgap-5647da58b088bbd2)
+
+running 7 tests
+test tests::missing_frame_detected ... ok
+test tests::mixed_bundle_frames_rejected ... ok
+test tests::tampered_chunk_rejected ... ok
+test tests::wrong_master_cannot_import ... ok
+test tests::airgap_roundtrip_shuffled_frames ... ok
+test tests::file_sneakernet_roundtrip ... ok
+test tests::frames_are_qr_encodable ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.64s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_auditlog-e753c5e3777d7a61)
+
+running 4 tests
+test tests::kind_names_stable ... ok
+test tests::appends_across_reopens ... ok
+test tests::malformed_lines_skipped ... ok
+test tests::creates_and_roundtrips ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_crypto-fbb324cc84a5083b)
+
+running 26 tests
+test aead::tests::empty_plaintext_ok ... ok
+test aead::tests::random_nonce_means_no_deterministic_ciphertext ... ok
+test aead::tests::roundtrip ... ok
+test aead::tests::tamper_detected ... ok
+test aead::tests::wrong_key_fails ... ok
+test aead::tests::truncated_blob_rejected ... ok
+test boxcrypt::tests::empty_plaintext_box ... ok
+test boxcrypt::tests::seal_open_roundtrip ... ok
+test boxcrypt::tests::sealed_is_randomized ... ok
+test identity::tests::fingerprint_is_stable_hex16 ... ok
+test boxcrypt::tests::tampered_box_rejected ... ok
+test boxcrypt::tests::wrong_recipient_cannot_open ... ok
+test identity::tests::seed_export_import_preserves_identity ... ok
+test identity::tests::sign_verify_roundtrip ... ok
+test identity::tests::verify_rejects_tampered_message ... ok
+test kdf::tests::fingerprint_stable_and_short ... ok
+test identity::tests::x25519_agreement_matches_both_sides ... ok
+test identity::tests::verify_rejects_wrong_device ... ok
+test aead::tests::large_plaintext_roundtrip ... ok
+test kdf::tests::salt_hex_roundtrip ... ok
+test kdf::tests::subkeys_domain_separated ... ok
+test secret::tests::debug_does_not_leak_key ... ok
+test secret::tests::generate_is_random ... ok
+test kdf::tests::kdf_deterministic ... ok
+test kdf::tests::kdf_passphrase_matters ... ok
+test kdf::tests::kdf_salt_matters ... ok
+
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 25.67s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_legal_authority-7f94a2d16ae71998)
+
+running 10 tests
+test tests::attach_denied_on_official_source ... ok
+test tests::cite_through_host ... ok
+test tests::print_manifest ... ignored
+test tests::manifest_registers_clean ... ok
+test tests::rank_through_host ... ok
+test tests::read_op_needs_read_cap ... ok
+test tests::static_manifest_agrees ... ok
+test tests::resolve_section_15_through_host ... ok
+test tests::attach_allowed_on_commentary_then_cites ... ok
+test tests::codons_coexist_with_noter_notes ... ok
+
+test result: ok. 9 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 19.85s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_mesh-5eabaf46b6c08750)
+
+running 9 tests
+test discovery::tests::discover_finds_local_beacon ... ignored, sandbox blocks UDP send; run on real LAN
+test discovery::tests::decode_rejects_garbage ... ok
+test discovery::tests::beacon_codec_roundtrip ... ok
+test session::tests::session_keys_match_and_fingerprints_agree ... ok
+test session::tests::identities_attested_both_sides ... ok
+test session::tests::tampered_frame_rejected ... ok
+test session::tests::oversize_send_rejected ... ok
+test session::tests::large_message_roundtrip ... ok
+test session::tests::session_roundtrip ... ok
+
+test result: ok. 8 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.94s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_mobile-0fbef92ba2dc6782)
+
+running 5 tests
+test tests::field_timestamp_sane ... ok
+test tests::offline_capture_queues_ops ... ok
+test tests::online_flag_and_airgap_fallback ... ok
+test tests::queue_survives_restart ... ok
+test tests::update_delete_queue_and_drain ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 34.29s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_model-4e66233f4441e6da)
+
+running 7 tests
+test notes::tests::create_get_roundtrip ... ok
+test notes::tests::attach_and_read ... ok
+test notes::tests::graph_backlinks_and_dangling ... ok
+test notes::tests::delete_tombstones ... ok
+test notes::tests::update_bumps_version ... ok
+test notes::tests::wikilink_extraction ... ok
+test notes::tests::markdown_body_preserved_verbatim ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_organelle-8ce303fa0ce35e25)
+
+running 13 tests
+test airgap::tests::rust_manifest_matches_static_json ... ok
+test airgap::tests::static_manifest_validates ... ok
+test crypto::tests::rust_manifest_matches_static_json ... ok
+test crypto::tests::static_manifest_validates ... ok
+test airgap::tests::frame_codec_roundtrips_through_host_with_receipts ... ok
+test crypto::tests::crypto_roundtrips_through_host_with_receipts ... ok
+test tests::read_op_needs_read_cap ... ok
+test tests::input_schema_rejects_bad_input ... ok
+test tests::manifest_registers_clean ... ok
+test tests::receipts_chain_verifies ... ok
+test tests::search_and_backlinks_through_host ... ok
+test tests::write_op_needs_write_cap ... ok
+test tests::share_roundtrip_through_host ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.68s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_redteam-527308e3908472e9)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/attacks.rs (target/debug/deps/attacks-e575f3339a12cb2e)
+
+running 21 tests
+test r13_garbage_vv_bytes_tolerated ... ok
+test r12_payload_swap_rejected_before_parse ... ok
+test r11_unpaired_valid_signature_rejected ... ok
+test r15_tampered_text_with_stale_id_rejected ... ok
+test r17_fake_official_url_rejected ... ok
+test r14_forged_corpus_without_valid_signature_rejected ... ok
+test r16_provenance_hash_mismatch_rejected ... ok
+test r19_tier_confusion_at_rank_rejected ... ok
+test r18_duplicate_source_ids_rejected ... ok
+test r21_wrong_corpus_version_rejected ... ok
+test r2_replay_cannot_resurrect_tombstone ... ok
+test r3_peer_cannot_impersonate_peer ... ok
+test r4_cross_context_keys_do_not_interoperate ... ok
+test r5_share_sender_rewrite_rejected ... ok
+test r6_airgap_splice_rejected ... ok
+test r20_hostile_resolve_queries_fail_safe ... ok
+test r8_conflict_flood_bounded ... ok
+test r7_mesh_sessions_ephemeral_and_bound ... ok
+test r1_file_bitflip_never_yields_wrong_plaintext ... ok
+test r9_search_index_tamper_fails_closed ... ok
+test r10_kdf_is_expensive ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.51s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_search-4813119732ca219b)
+
+running 6 tests
+test tests::case_insensitive ... ok
+test tests::search_finds_and_ranks ... ok
+test tests::tokenize_basics ... ok
+test tests::reindex_replaces ... ok
+test tests::remove_note_drops_terms ... ok
+test tests::index_persists_sealed ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.87s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_share-85185117d6f88fea)
+
+running 7 tests
+test tests::empty_attachments_ok ... ok
+test tests::package_serializes_for_transport ... ok
+test tests::share_key_is_fresh_per_package ... ok
+test tests::share_receive_roundtrip ... ok
+test tests::tampered_payload_fails ... ok
+test tests::wrong_recipient_cannot_open ... ok
+test tests::sender_spoof_fails ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_store-33cc64ea5fc34797)
+
+running 10 tests
+test store::tests::missing_note_errors ... ok
+test store::tests::attachment_roundtrip ... ok
+test store::tests::payload_tamper_detected ... ok
+test store::tests::roundtrip_note ... ok
+test store::tests::rekey_rotates_both_layers ... ok
+test store::tests::changed_since_cursor ... ok
+test store::tests::tombstone_and_list_filtering ... ok
+test store::tests::upsert_updates ... ok
+2026-11-23 18:26:02.960: ERROR CORE sqlcipher_page_cipher: hmac check failed for pgno=1
+2026-11-23 18:26:02.965: ERROR CORE sqlite3Codec: error decrypting page 1 data: 1
+2026-11-23 18:26:02.966: ERROR CORE sqlcipher_codec_ctx_set_error 1
+test store::tests::wrong_key_rejected ... ok
+test store::tests::file_persists_encrypted ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.67s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_sync-89ae8699b52485c9)
+
+running 17 tests
+test engine::tests::conflict_copy_gc_caps_live_copies ... ok
+test engine::tests::identity_spoof_rejected ... ok
+test engine::tests::tombstone_propagates ... ok
+test engine::tests::concurrent_edits_resolve_deterministically_with_conflict_copy ... ok
+test engine::tests::two_way_sync ... ok
+test engine::tests::replayed_old_envelope_ignored ... ok
+test engine::tests::unknown_writer_rejected ... ok
+test envelope::tests::seal_verify_open_roundtrip ... ok
+test envelope::tests::bytes_roundtrip ... ok
+test envelope::tests::tampered_header_fails_verify ... ok
+test vector::tests::bump_and_compare ... ok
+test vector::tests::bytes_roundtrip ... ok
+test vector::tests::concurrent_detected ... ok
+test vector::tests::merge_is_join ... ok
+test envelope::tests::tampered_payload_fails_verify ... ok
+test envelope::tests::wrong_master_cannot_open ... ok
+test engine::tests::simultaneous_conflict_both_sides_agree_then_converge ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.64s
+
+     Running unittests src/lib.rs (target/debug/deps/noter_ui-f4bbc4b3ff87d7d7)
+
+running 10 tests
+test commands::tests::attach_roundtrip_command ... ok
+test commands::tests::backlinks_in_view ... ok
+test commands::tests::full_note_lifecycle ... ok
+test commands::tests::airgap_commands ... ok
+test commands::tests::search_command ... ok
+test commands::tests::share_commands ... ok
+test commands::tests::mesh_sync_commands ... ok
+test commands::tests::share_sender_mismatch_is_logged ... ok
+2026-11-23 18:26:51.947: ERROR CORE sqlcipher_page_cipher: hmac check failed for pgno=1
+2026-11-23 18:26:51.962: ERROR CORE sqlite3Codec: error decrypting page 1 data: 1
+2026-11-23 18:26:51.962: ERROR CORE sqlcipher_codec_ctx_set_error 1
+test commands::tests::unlock_failure_is_logged ... ok
+2026-11-23 18:26:54.567: ERROR CORE sqlcipher_page_cipher: hmac check failed for pgno=1
+2026-11-23 18:26:54.567: ERROR CORE sqlite3Codec: error decrypting page 1 data: 1
+2026-11-23 18:26:54.567: ERROR CORE sqlcipher_codec_ctx_set_error 1
+test commands::tests::unlock_with_passphrase ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 62.88s
+
+   Doc-tests noter_airgap
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_auditlog
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_crypto
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_legal_authority
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_mesh
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_mobile
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_model
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_organelle
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_redteam
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_search
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_share
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_store
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_sync
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests noter_ui
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
